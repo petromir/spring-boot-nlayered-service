@@ -1,4 +1,4 @@
-package com.petromirdzhunev.config;
+package com.petromirdzhunev.config.exception;
 
 import java.io.IOException;
 import java.time.LocalDateTime;

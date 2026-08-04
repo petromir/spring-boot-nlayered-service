@@ -1,4 +1,4 @@
-package com.petromirdzhunev.config;
+package com.petromirdzhunev.config.security;
 
 import org.springframework.boot.context.properties.ConfigurationProperties;
 

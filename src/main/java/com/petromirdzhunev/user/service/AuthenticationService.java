@@ -10,7 +10,7 @@ import javax.crypto.SecretKey;
 import org.springframework.security.core.Authentication;
 import org.springframework.stereotype.Component;
 
-import com.petromirdzhunev.config.JwtProperties;
+import com.petromirdzhunev.config.security.JwtProperties;
 import com.petromirdzhunev.user.entity.AuthUser;
 
 import io.jsonwebtoken.Claims;
